@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartita para Dani</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="musicaUno" src="assets/Enrique_JuanLuis_CuandoMeEnamoro.mp3" loop></audio>
+<audio id="musicaDos" src="assets/DUKI_Bizarrap_BuscarteLejos.mp3" loop></audio> 
+<audio id="musicaTres" src="assets/DUKI_Leby_NoMeLlores_Remix.mp3" loop></audio> 
+
+<div class="carta">
+
+    <div class="header-content" id="paginaUno">
+        <h2>Esto es una cartita para una personita muy especial</h2>
+        <h1>Para Dani<span class="corazon-titulo">❤️</span></h1>
+
+        <div class="mensaje-con-imagen">
+            <img src="https://i.postimg.cc/RhxrQpVv/IMG-20251121-121551.jpg" alt="Gatito con flores">
+            <p>Hola Dani, te dejo esta cartita con mucho cariño y para que sepas lo mucho que te quiero.</p>
+        </div>
+    </div>
+    
+    <div class="control-audio">
+        <button class="corazon-play" onclick="iniciarCarta()">
+            <span class="play-icon"></span> 
+        </button>
+    </div>
+    
+    <div class="pagina-dos" id="paginaDos">
+        
+        <div class="contenedor-letra-imagen" id="contenedorLetra">
+        </div>
+
+        <p class="mensaje-final-parte-dos" id="mensajeParteDos" style="display: none;">
+            "yia, muy cursi, temazo, pero mejor pongamos una cancion del duko, asi la carta se siente 100% mi estilo"
+        </p>
+
+        <div class="control-audio-dos" id="controlAudioDos" style="display: none;">
+            <button class="corazon-play" onclick="iniciarSegundaMusica()">
+                <span class="play-icon"></span>
+            </button>
+        </div>
+        
+    </div> 
+    
+    <div class="lovepik-pink-love-dividing-line-png-image_401182898_wh860.png"></div> 
+
+    <div class="pagina-tres" id="paginaTres" style="display: none;">
+        
+        <p class="frase-preliminar-tres">ahora si, primero vamos con</p>
+
+        <h2 class="titulo-parte-tres">¿Que Pienso de Daniii?</h2>
+
+        <div class="layout-parte-tres">
+            
+            <div class="columna-imagen-tres">
+                 <img src="https://i.postimg.cc/L8MLr6Px/1763827656193.png" alt="Imagen especial para Dani">
+            </div>
+            
+            <div class="columna-texto-tres">
+                <p class="texto-parte-tres-arriba">
+                    Que opino de vos?? 
+                    Opino, que sos una chica muy simpatica, inteligente, linda, tierna, graciosa, creativa, amable.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="texto-adicional-parte-tres">
+            <p>Podria decir varias cosas de lo que pienso de vos, pero la carta seria demasiado larga, pero esos son las principales cosas que destacan de vos, sos una chica perfecta, sin defectos...</p>
+        </div>
+        
+        <div class="frase-final-parte-tres">
+            <p>Excepto ser Chilena</p>
+        </div>
+
+    </div>
+    
+    <div class="lovepik-pink-love-dividing-line-png-image_401182898_wh860.png"></div>
+
+    <div class="pagina-cuatro" id="paginaCuatro" style="display: none;">
+        <p class="hashtag-cuatro">#humor #chiste #broma</p>
+        <div class="layout-parte-cuatro"> 
+            <div class="columna-imagen-cuatro">
+                 <img src="https://i.postimg.cc/FsBtr6Zd/IMG-20251123-140505.jpg" alt="Imagen de humor">
+            </div>
+            <div class="columna-texto-cuatro">
+                <p class="texto-chiste-respuesta">Bromitaaa, si desde que te conoci me dieron una ganas de ir a chile y cumplir varios planes que quiero con vos.</p>
+            </div>
+        </div>
+
+        <h2 class="titulo-planes-cuatro">¿Que Planes me Gustaria con Dani?</h2>
+
+        <p class="texto-plan-completo">Mi primer plan y el que mas me encataria cumplir es el poder conocernos, seria un lujo total poder conocerte.</p>
+
+        <div class="layout-planes-secundario-cuatro">
+            <div class="columna-texto-secundario-cuatro">
+                <p class="texto-planes-cuatro-secundario">Por eso uno de mis planes es ir a Chile, conocer su cultura, gastronomía y pasarla bien, y desearia que mi compañera y guia seas vos</p>
+            </div>
+            <div class="columna-imagen-secundaria-cuatro">
+                <img src="https://i.postimg.cc/dt71Y3Z6/IMG-20251123-164140.png" alt="Imagen de planes">
+            </div>
+        </div>
+
+        <div class="layout-planes-adicional-cuatro">
+            <div class="columna-imagen-adicional-cuatro">
+                <img src="https://i.postimg.cc/L6NXdWTz/IMG-20251123-183744.png" alt="Imagen de Argentina">
+            </div>
+            <div class="columna-texto-adicional-cuatro">
+                <p class="texto-planes-adicional-cuatro">También me encantaria conocer mas mi país junto a vos, que viajemos por Argentina juntos y que puedas conocer vos mi cultura igual</p>
+            </div>
+        </div>
+
+        <p class="texto-parrafo-planes-cuatro">Miles de planes me gustaría hacer con vos, mates, charlas, pelis, jugar, cocinar juntos, domingos de asados, cualquier plan que incluya estar con dani me encantaría. Nunca me cansaría de compartir tiempo contigo, simplemente, crear momentos lindos con vos seria algo perfecto para mi</p>
+
+        <div class="layout-planes-simple-cuatro">
+            <div class="columna-texto-simple-cuatro">
+                <p class="texto-planes-simple-cuatro">Se que son cosas simples, pero que a mi me harían muy feliz, aunque vos te merezcas mas que eso...</p>
+            </div>
+            <div class="columna-imagen-simple-cuatro">
+                <img src="https://i.postimg.cc/KvYZh1Ld/IMG-20251123-005337.png" alt="Imagen de momentos simples">
+            </div>
+        </div>
+        
+    </div>
+    
+    <div class="lovepik-pink-love-dividing-line-png-image_401182898_wh860.png"></div>
+
+    <div class="pagina-cinco" id="paginaCinco" style="display: none;">
+        
+        <h2 class="titulo-parte-cinco">¿Que te Mereces Dani?</h2>
+
+        <p class="texto-parte-cinco-general">Te mereces todo lo lindo y mucho más, aunque seamos de clases distintas, vos de clase alta y yo el pibe de barrio, te trataría como la reina que sos igual</p>
+        
+        <div class="layout-parte-cinco-caprichos">
+            <div class="columna-imagen-cinco-caprichos">
+                <img src="https://i.postimg.cc/j2bKpHmx/IMG-20251123-WA0058.jpg" alt="Cumpliendo caprichos">
+            </div>
+            <div class="columna-texto-cinco-caprichos">
+                <p class="texto-cinco-caprichos">Te cumpliria todos tus caprichos, comida, ropa, uñas, etc. Lo que vos quieras yo te lo cumplo, con tal de que seas feliz</p>
+            </div>
+        </div>
+        
+        <p class="texto-parte-cinco-final">Lo que no te mereces es que la pases mal o andar perdiendo tu tiempo con un tarado como yo, pero te juro que me dolería una banda saber que ya no queres hablar conmigo y alejarte de mi, pero aun asi te diria...</p>
+        
+    </div>
+    
+    <div class="lovepik-pink-love-dividing-line-png-image_401182898_wh860.png"></div>
+
+    <div class="pagina-seis" id="paginaSeis" style="display: none;">
+        <h2 class="titulo-parte-seis">Gracias Daniii</h2>
+        <p class="texto-parte-seis-agradecimiento">
+            Por que Gracias? Por todo dani, yo se que hace solo 2 meses nos conocemos y empezamos a hablar, pero para mi fueron lindos estos 2 meses pasando tiempo con vos, este año fue raro para mi, venia de dias grises y desde que empezamos a hablar y a jugar, mis dias empezaron a tomar mas color, y muchas gracias enserio dani por aguantarme este tiempo, por escucharme, por ayudarme a sentirme mejor, enserio, gracias Dani por tanto y perdon por tan poco. Simplemente, gracias.
+        </p>
+        <img src="https://i.postimg.cc/j5Zb3ZBM/IMG-20251123-223000.png" alt="Imagen de agradecimiento" class="imagen-parte-seis">
+    </div>
+
+    <div class="lovepik-pink-love-dividing-line-png-image_401182898_wh860.png"></div>
+    
+    <div class="pagina-siete" id="paginaSiete" style="display: none;">
+        <p class="frase-preliminar-siete">Aca te dejo una cancion donde esta duki que me encanta y estoy escuchando mucho últimamente, por si la queres escuchar</p>
+        <div class="control-audio-tres">
+            <button class="play-button-green" onclick="iniciarTerceraMusica()">
+                <span class="play-icon-black"></span>
+            </button>
+        </div>
+        
+        <div class="texto-final-siete">
+             <p class="texto-cancion-siete">O se llama **No me llores- Remix** por si la queres escuchar en otro momento, pero ya sali con cualquier cosa.</p>
+
+            <p>
+                Y bueno, para cerrar la carta, unas ultimas palabras antes.<br><br>
+                Dani, perdon, enserio, yo se que te resulto ser molesto algunas veces, pero es la primera vez que me pongo asi por una chica. Se que puedo llegar a ser molesto también diciendote a cada rato que me siento mal o esas mrd que me pasan, nose que me pasa, este año comenze asi, a sobrepensar todo y bajonearme yo solo, pero desde que empezamos a hablar mi dias empezaron a estar muchisimo mejor, no pense encontrar a una persona asi de increible en el roblox jajaj. Se que no soy un hombre perfecto, tengo miles de inseguridades y defectos, es mas, me odio, pero cuando estoy con vos, no me odio tanto, simplemente, aunque no estemos juntos, sos mi lugar favorito.
+            </p>
+
+            <p>
+                Y esta es la primera vez que me pongo asi de cursi por alguien, esto es lo que vos generaste en mi, en fin.
+            </p>
+
+            <p>
+                Odio que te enojes o que te sientas mal por mi culpa, ya es la tercera vez que la cago asi y me hace poner mal, asi que, es lo unico que te pido que me perdones y volvamos a hablar, a jugar y pasar momentos juntos, una ultima oportunidad, ya si la vuelvo a cagar por 4ta vez, no te molesto nunca mas... 
+            </p>
+            
+            <p class="despedida-siete">
+                Te quiero y te aprecio mucho dani, sos la mejor persona que conoci, nunca cambies ♡.
+            </p>
+
+        </div>
+
+    </div>
+    
+    <div class="flor-separador peonia-seis"></div>
+
+    <div class="pagina-ocho" id="paginaOcho" style="display: none;">
+        <p class="firma-ocho">
+            **Atte: Emanuel**<br>
+            Para: La chica mas linda de todo el mundo, Daniela
+        </p>
+    </div>
+    
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
